@@ -14,7 +14,7 @@ export default {
       variant: 'diagram',
       eyebrow: 'Cybersecurity for healthcare practices',
       headline: 'Expert-managed security for',
-      rotating: ['dental practices', 'medical practices', 'specialty clinics'],
+      rotating: ['dental practices and businesses', 'medical practices and businesses'],
       sub: 'SecureTrust Cyber protects small and mid-size practices from ransomware and data breaches. Our specialists run the security for you, from firewall to patching, and keep the evidence your HIPAA risk analysis needs.',
       primary: { label: 'Talk to an Expert', href: 'talk-to-an-expert' },
       secondary: { label: 'See the platform', href: 'products' },
