@@ -25,6 +25,11 @@ export const PAGES = [
     blurb: 'Stop attacks in real time with AI/ML detection.',
     mega: { menu: 'products', col: 0 }, footer: 'products',
   }),
+  page('products/agentic-threat-prevention', 'Agentic Threat Prevention', {
+    group: 'products', category: 'network-security', order: 1.5, icon: 'shield',
+    blurb: 'Limit the spread of AI-driven attacks.',
+    mega: { menu: 'products', col: 0 }, footer: 'products',
+  }),
   page('products/dns-security', 'DNS Security', {
     group: 'products', category: 'network-security', order: 2, icon: 'globe',
     blurb: 'Block malicious domains and detect hidden DNS abuse.',
