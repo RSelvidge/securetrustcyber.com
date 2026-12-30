@@ -5,7 +5,7 @@ export default {
   type: 'page',
   title: 'Agentic Threat Prevention',
   metaTitle: 'Agentic Threat Prevention for AI-Driven Attacks | SecureTrust Cyber',
-  metaDescription: 'See how Cato restricts suspicious network activity on a compromised device, what ARTEX lab tests showed and how SecureTrust can review your coverage.',
+  metaDescription: 'Learn how SecureTrust helps contain AI-driven attacks, see results from third-party ARTEX lab tests and review your network coverage.',
   cta: {
     heading: 'Which devices would be protected?',
     body: 'Walk through your network with SecureTrust. We’ll review traffic routes, licensing and blocking policies, and identify where you need endpoint protection.',
@@ -18,7 +18,7 @@ export default {
           <div>
             <p class="agtp-label">Agentic Threat Prevention</p>
             <h1>Stop an AI-driven attack from spreading.</h1>
-            <p>An attacker using AI can move from one compromised workstation to your servers in minutes. Cato can temporarily block risky connections from that device while other staff keep working.</p>
+            <p>An attacker using AI can move from one compromised workstation to your servers in minutes. SecureTrust can temporarily block risky connections from that device while other staff keep working.</p>
             <a class="btn btn--primary"${ctx.linkAttrs('talk-to-an-expert')} href="${ctx.url('talk-to-an-expert')}">Talk to an Expert</a>
           </div>
           <figure>
@@ -55,28 +55,28 @@ export default {
         <p class="eyebrow">How it works</p>
         <h2 class="section__title">When a routine request becomes suspicious</h2>
         <div class="agtp-columns">
-          <div><h3>01 &nbsp; Spot the change</h3><p>A reception computer normally opens the scheduling system. Today it starts contacting unfamiliar servers. Cato compares that activity with the device’s history and other security alerts.</p></div>
-          <div><h3>02 &nbsp; Limit access</h3><p>If the pattern suggests an attack, Cato can restrict that computer’s next actions, such as connecting to a file share. The same share can stay available to other users.</p></div>
-          <div><h3>03 &nbsp; Reassess the risk</h3><p>Cato records blocked connections and adjusts restrictions as activity changes. Your security team can see which device triggered a control, what it blocked and when it expires.</p></div>
+          <div><h3>01 &nbsp; Spot the change</h3><p>A reception computer normally opens the scheduling system. Today it starts contacting unfamiliar servers. The SecureTrust platform compares that activity with the device’s history and other security alerts.</p></div>
+          <div><h3>02 &nbsp; Limit access</h3><p>If the pattern suggests an attack, SecureTrust can restrict that computer’s next actions, such as connecting to a file share. The same share can stay available to other users.</p></div>
+          <div><h3>03 &nbsp; Reassess the risk</h3><p>The SecureTrust platform records blocked connections and adjusts restrictions as activity changes. Your security team can see which device triggered a control, what it blocked and when it expires.</p></div>
         </div>
       </div></section>
       <section class="section section--muted agtp-body"><div class="container">
-        <p class="eyebrow">Cato and Novee Security lab results</p>
+        <p class="eyebrow">Third-party lab results</p>
         <h2 class="section__title">What happened when researchers tested ARTEX?</h2>
-        <p>In a Windows test network, researchers ran ARTEX and Novee’s own AI agents against vulnerable systems. After several rounds of testing and defensive changes, Cato reported that neither reached its objective.</p>
+        <p>In a Windows test network, researchers ran ARTEX and Novee’s own AI agents against vulnerable systems. After several rounds of testing and defensive changes, the researchers reported that neither reached its objective.</p>
         <div class="agtp-columns">
           <div><strong>15m 51s</strong>Time Novee’s agents took to gain domain administrator privileges without Agentic Threat Prevention.</div>
-          <div><strong>6 of 6</strong>Attempts by Novee’s agent to upload a malicious script to SharePoint that Cato blocked in a separate test.</div>
-          <div><strong>44 of 44</strong>Anonymous file-sharing connections Cato blocked from one suspicious host while leaving other users’ access intact.</div>
+          <div><strong>6 of 6</strong>Attempts by Novee’s agent to upload a malicious script to SharePoint blocked by the platform in a separate test.</div>
+          <div><strong>44 of 44</strong>Anonymous file-sharing connections the platform blocked from one suspicious host while leaving other users’ access intact.</div>
         </div>
         <p>These figures describe individual lab exercises. Results depend on network design and policy settings.</p>
-        <a href="https://www.catonetworks.com/blog/are-you-artex-ready-we-asked-novee-to-put-cato-to-the-test/">Read the Cato and Novee test report →</a>
+        <a href="https://www.catonetworks.com/blog/are-you-artex-ready-we-asked-novee-to-put-cato-to-the-test/">Read the original lab report →</a>
       </div></section>
       <section class="section agtp-body"><div class="container">
         <h2 class="section__title">Coverage and requirements</h2>
-        <details open><summary>Does this isolate the entire computer?</summary><p>No. Cato enforces restrictions on connections that travel through its network. Local processes and traffic that stays inside your office may need separate endpoint or network controls.</p></details>
+        <details open><summary>Does this isolate the entire computer?</summary><p>No. SecureTrust applies these controls to connections routed through the managed security platform. Local processes and traffic that stays inside your office may need separate endpoint or network controls.</p></details>
         <details><summary>How does this work alongside intrusion prevention?</summary><p>An <a href="${ctx.url('products/ips')}">intrusion prevention system</a> can block a known exploit. Agentic Threat Prevention also considers earlier activity across connections, so it can restrict a normally permitted action when the sequence suggests an attack.</p></details>
-        <details><summary>Is it included in my plan?</summary><p>Coverage depends on your Cato license. SecureTrust can check eligibility, TLS inspection and whether each threat category is set to monitor or block. <a href="https://knowledge.catonetworks.com/docs/what-is-agent-threat-prevention">Review Cato’s license requirements</a>.</p></details>
+        <details><summary>Is it included in my plan?</summary><p>Coverage depends on your SecureTrust plan and enabled services. SecureTrust can check eligibility, TLS inspection and whether each threat category is set to monitor or block. <a href="https://knowledge.catonetworks.com/docs/what-is-agent-threat-prevention">Review licensing requirements</a>.</p></details>
       </div></section>
     `,
   ],
